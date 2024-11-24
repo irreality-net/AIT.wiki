@@ -1,7 +1,10 @@
 # Overview
 
 Tech components are required to build [[Tiered Tech]] blocks. There are five types of components matching tier levels.
-They can be assembled and disassembled as regular components. Tiers >T1 require lower tech components and assemblers.
+They can be assembled and disassembled as regular components. 
+Tiers >T1 require lower tech components and assemblers and have separate tab in assembler blueprints:
+
+![tiered-tech-components](https://github.com/user-attachments/assets/bab54ccc-d58e-459f-89e2-7e750e1cb62a)
 
 | Tier | Component | Mass | Volume | Minimum Assembler Tier |
 |---|---|---:|---:|---|
@@ -9,9 +12,9 @@ They can be assembled and disassembled as regular components. Tiers >T1 require 
 | T2 | Rare Tech | 60 kg | 5 L | [Enhanced Assembler (T1)](Mods#si-tiered-tech) |
 | T3 | Exotic Tech | 70 kg | 5 L | [Proficient Assembler (T2)](Mods#si-tiered-tech) |
 | T4 | Prosonic Tech | 140 kg | 5 L | [Elite Assembler (T3)](Mods#si-tiered-tech) |
-| T5 | Tellurium Tech | | | [Prosonic Assembler (T4)](Mods#si-infinite-expanse) |
+| T5 | Tellurium Tech | 190 kg | 7 L | [Prosonic Assembler (T4)](Mods#si-infinite-expanse) |
 
-# Crafting Recipes
+# Assembler Blueprints
 
 | Tier | Component | T1 | T2 | T3 | T4 | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
 |---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
