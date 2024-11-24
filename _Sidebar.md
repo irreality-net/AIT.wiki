@@ -2,7 +2,7 @@
 * Stone Industries Universe
   * Quick Start
   * Discord
-  * Servers
+  * [Servers](Stone-Industries-Servers)
   * Map
   * Rules
   * Block Limits
