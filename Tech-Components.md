@@ -33,7 +33,7 @@ Due of this exotic tech become an equivalent of currency in [[Stone Industries U
 
 ## Disassembly
 
-Exotic Tech can be disassembled down to basic materials and act as source of ingots in emergency situations. Normally, it is much more profitable to use it as currency for buying ingots at trade stations instead of disassembly.
+Exotic Tech, as every other component, can be disassembled down to basic materials and act as source of ingots in emergency situations. Normally, it is much more profitable to use it as currency for buying ingots at trade stations instead of disassembly.
 
 | Tier | Component | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
