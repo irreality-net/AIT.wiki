@@ -1,6 +1,6 @@
 * Quick Start
 * Discord
 * [Servers](Stone-Industries-Servers)
-* Map
+* [Map](Stone-Industries-Map)
 * Rules
 * Block Limits
