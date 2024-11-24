@@ -6,7 +6,8 @@
   * Map
   * Rules
   * Block Limits
-* Tiered Tech
+* [[Tiered Tech]]
+  * [[Tech Components]]
   * Production Blocks
     * Assemblers
     * [[O2/H2 Generators]]
