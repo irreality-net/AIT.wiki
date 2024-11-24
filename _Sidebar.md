@@ -7,7 +7,7 @@
   * Hangar
   * Commands
   * Map
-  * Discord
+  * [Discord](Stone-Industries-Discord)
   * Rules
 * [[Tiered Tech]]
   * [[Tech Components]]
