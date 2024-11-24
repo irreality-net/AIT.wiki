@@ -6,7 +6,7 @@
   * Block Limits
   * Hangar
   * Commands
-  * Map
+  * [Map](Stone-Industries-Map)
   * [Discord](Stone-Industries-Discord)
   * Rules
   * Support Tickets
