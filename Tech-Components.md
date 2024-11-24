@@ -20,3 +20,18 @@ They can be assembled and disassembled as regular components. Tiers >T1 require 
 | T3 | Exotic Tech |  |  | 5 |  | 10 |  |  |  |  |  |  |  |  |
 | T4 | Prosonic Tech |  |  | 250 |  | 10 | 1 |  |  | 1 | 50 | 100 |  | 200 |
 | T5 | Tellurium Tech |  |  |  | 2 | 1 | 10 | 10 | 50 |  |  |  |  | 250 |
+
+# Exotic Tech
+
+Exotic Tech ("exo") allows to build Elite (T3) blocks which are the highest "affordable" tier before very expensive Prosonic and Tellurium levels. 
+That creates high demand for exotic tech while its supply is limited mainly by long assembly times. 
+
+Due of this exotic tech become an equivalent of currency in [[Stone Industries Universe]] and is used for trade transactions between players.
+
+## Disassembly
+
+Exotic Tech can be disassembled down to basic materials and act as source of ingots in emergency situations. Normally, it is much more profitable to use it as currency for buying ingots at trade stations instead of disassembly.
+
+| Tier | Component | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
+|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|
+| T3 | Exotic Tech | 10 | 50 | 400 | 600 |  | 800 | 2000 |  | 2250 |
