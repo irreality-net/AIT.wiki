@@ -16,7 +16,7 @@
     * [[Small Cargo Containers]]
     * [[Large Cargo Containers]]
   * Production Blocks
-    * Assemblers
+    * [[Assemblers]]
     * Refineries
     * [[O2/H2 Generators]]
     * Oxygen Farms
