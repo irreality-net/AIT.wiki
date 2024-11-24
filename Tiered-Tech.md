@@ -8,9 +8,9 @@ Tiered blocks have name prefix indicating their tier, icon overlay and require s
 
 | Tier | Component | Icon Overlay |Block Name Prefix |
 |---|---|---|---|
-| T1 | Common Tech | 1 chevron | Enhanced |
-| T2 | Rare Tech | 2 chevrons | Proficient |
-| T3 | Exotic Tech | 3 chevrons | Elite |
-| T4 | Prosonic Tech | blue tech | Prosonic |
-| T5 | Tellurium Tech | yellow tech |Tellurium |
+| T1 | [Common Tech](Tech-Components) | 1 chevron | Enhanced |
+| T2 | [Rare Tech](Tech-Components) | 2 chevrons | Proficient |
+| T3 | [Exotic Tech](Tech-Components) | 3 chevrons | Elite |
+| T4 | [Prosonic Tech](Tech-Components) | blue tech | Prosonic |
+| T5 | [Tellurium Tech](Tech-Components) | yellow tech |Tellurium |
 
