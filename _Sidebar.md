@@ -1,11 +1,14 @@
 * [[Home]]
 * [[Stone Industries Universe]]
   * Quick Start
-  * Discord
   * [Servers](Stone-Industries-Servers)
-  * Map
-  * Rules
+  * Avoiding Grid Deletion
   * Block Limits
+  * Hangar
+  * Commands
+  * Map
+  * Discord
+  * Rules
 * [[Tiered Tech]]
   * [[Tech Components]]
   * Inventory Blocks
