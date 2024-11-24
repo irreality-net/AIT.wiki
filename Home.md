@@ -8,5 +8,5 @@ Founded in November 2024 by Michael Abrasax (irreality.net).
 
 This wiki contains information about Space Engineers game ecosystem including vanilla mechanics, scripts, mods and plugins with focus on [[Stone Industries Universe]] where AIT is currently located. 
 
-All datasheets published in wiki are based on [SI world settings](Stone-Industries#world-settings).
+All datasheets published in wiki are based on [Stone Industries World Settings](https://github.com/irreality-net/AIT/wiki/Stone-Industries-Map#world-settings).
 
