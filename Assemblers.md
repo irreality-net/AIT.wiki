@@ -11,6 +11,10 @@
 | [Proficient Industrial Assembler](Mods#si-tiered-tech) | T2 | 11,014&nbsp;kg | 1x2x2 | 2.24&nbsp;MW | 1&nbsp;kW | 1,200% | 100% | 150.00&nbsp;kL |
 | [Elite Assembler](Mods#si-tiered-tech) | T3 | 15,936&nbsp;kg | 1x1x2 | 4.48&nbsp;MW | 1&nbsp;kW | 2,400% | 100% | 187.50&nbsp;kL |
 | [Elite Industrial Assembler](Mods#si-tiered-tech) | T3 | 15,936&nbsp;kg | 1x2x2 | 4.48&nbsp;MW | 1&nbsp;kW | 2,400% | 100% | 187.50&nbsp;kL |
+| [Prosonic Assembler](Mods#si-infinite-expanse) | T4 | 30,816&nbsp;kg | 1x1x2 | 8.48&nbsp;MW | 1&nbsp;kW | 4,800% | 100% | 207.50&nbsp;kL |
+| [Prosonic Industrial Assembler](Mods#si-infinite-expanse) | T4 | 31,872&nbsp;kg | 1x2x2 | 4.48&nbsp;MW | 1&nbsp;kW | 4,800% | 100% | 207.50&nbsp;kL |
+| [Tellurium Assembler](Mods#si-infinite-expanse) | T5 | 53,996&nbsp;kg | 1x1x2 | 12.48&nbsp;MW | 1&nbsp;kW | 9,600% | 100% | 247.50&nbsp;kL |
+| [Tellurium Industrial Assembler](Mods#si-infinite-expanse) | T5 | 66,744&nbsp;kg | 1x2x2 | 4.48&nbsp;MW | 1&nbsp;kW | 9,600% | 100% | 187.50&nbsp;kL |
 
 ## Small Grid
 Not available for small grid.
