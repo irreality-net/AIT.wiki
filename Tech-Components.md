@@ -17,7 +17,7 @@ Tiers >T1 require lower tech components and assemblers and have separate tab in 
 # Assembler Blueprints
 
 | Tier | Component | T1 | T2 | T3 | T4 | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
-|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | T1 | Common Tech |  |  |  |  |  |  | 16 | 24 |  | 32 | 80 |  | 90 |
 | T2 | Rare Tech | 5 |  |  |  |  | 10 |  |  |  |  |  |  |  |
 | T3 | Exotic Tech |  |  | 5 |  | 10 |  |  |  |  |  |  |  |  |
@@ -36,5 +36,5 @@ Due of this exotic tech become an equivalent of currency in [[Stone Industries U
 Exotic Tech can be disassembled down to basic materials and act as source of ingots in emergency situations. Normally, it is much more profitable to use it as currency for buying ingots at trade stations instead of disassembly.
 
 | Tier | Component | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
-|---|---|---:|---:|---|---:|---:|---:|---:|---:|---:|
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | T3 | Exotic Tech | 10 | 50 | 400 | 600 |  | 800 | 2000 |  | 2250 |
