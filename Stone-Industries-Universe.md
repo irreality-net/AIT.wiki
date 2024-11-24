@@ -1,6 +1,4 @@
-* Quick Start
-* Discord
-* [Servers](Stone-Industries-Servers)
-* [Map](Stone-Industries-Map)
-* Rules
-* Block Limits
+Official source of information about Stone Industries Universe is always published at their [[Discord]] server, messages-of-day and help commands.
+
+The information copied and published to this wiki is only for quick reference and might be outdated or incomplete.
+AIT is not affiliated with Stone Industries, their administration and staff.
