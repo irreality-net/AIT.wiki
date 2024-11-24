@@ -10,6 +10,7 @@
   * [[Tech Components]]
   * Inventory Blocks
     * [[Small Cargo Containers]]
+    * [[Large Cargo Containers]]
   * Production Blocks
     * Assemblers
     * [[O2/H2 Generators]]
