@@ -18,5 +18,6 @@
   * Production Blocks
     * [[Assemblers]]
     * [[Refineries]]
+    * Stone Incinerators
     * [[O2/H2 Generators]]
     * Oxygen Farms
