@@ -2,12 +2,12 @@
 ## Large Grid
 | Block | Tier | Mass | Dimensions | Inventory | Cargo mass |
 |---|:---:|---:|:---:|---:|---:|
-| [Large Cargo Container](Mods#si-tiered-tech) | T0 | 2,593.6&nbsp;kg | 3x3x3 | 4.22&nbsp;ML | 42.18&nbsp;t - 11,812.5&nbsp;t |
-| [Enhanced Large Quantum Container](Mods#si-tiered-tech) | T1 | 6,144.4&nbsp;kg | 3x3x3 | 8.44&nbsp;ML | 84.37&nbsp;t - 23,625&nbsp;t |
-| [Proficient Large Quantum Container](Mods#si-tiered-tech) | T2 | 8,541.6&nbsp;kg | 3x3x3 | 16.88&nbsp;kL | 168.75&nbsp;t - 47,250&nbsp;t |
-| [Timelord Large Quantum Container](Mods#si-tiered-tech) | T3 | 11,933.4&nbsp;kg | 3x3x3 | 33.75&nbsp;ML | 337.5&nbsp;t - 94,500&nbsp;t |
-| [Infinite Large Prosonic Container](Mods#si-infinite-expanse) | T4 | 23,866.8&nbsp;kg | 3x3x3 | 202.5&nbsp;ML | 2,025&nbsp;t - 567&nbsp;t |
-| [Infinite Large Tellurium Container](Mods#si-infinite-expanse) | T5 | 52,233.6&nbsp;kg | 3x3x3 | 421.88&nbsp;ML | 4,218.75&nbsp;t - 1,181.25&nbsp;kt |
+| [Large Cargo Container](Mods#si-tiered-tech)<br/>[Large Industrial Cargo Container](Mods#si-tiered-tech) | T0 | 2,593.6&nbsp;kg | 3x3x3 | 4.22&nbsp;ML | 42.18&nbsp;t - 11,812.5&nbsp;t |
+| [Enhanced Large Quantum Container](Mods#si-tiered-tech)<br/>[Enhanced Large I. Cargo Container](Mods#si-tiered-tech) | T1 | 6,144.4&nbsp;kg | 3x3x3 | 8.44&nbsp;ML | 84.37&nbsp;t - 23,625&nbsp;t |
+| [Proficient Large Quantum Container](Mods#si-tiered-tech)<br/>[Proficient Large I. Cargo Container](Mods#si-tiered-tech) | T2 | 8,541.6&nbsp;kg | 3x3x3 | 16.88&nbsp;kL | 168.75&nbsp;t - 47,250&nbsp;t |
+| [Timelord Large Quantum Container](Mods#si-tiered-tech)<br/>[Elite Large I. Cargo Container](Mods#si-tiered-tech) | T3 | 11,933.4&nbsp;kg | 3x3x3 | 33.75&nbsp;ML | 337.5&nbsp;t - 94,500&nbsp;t |
+| [Infinite Large Prosonic Container](Mods#si-infinite-expanse)<br/>[Prosonic Large I. Cargo Container](Mods#si-infinite-expanse) | T4 | 23,866.8&nbsp;kg | 3x3x3 | 202.5&nbsp;ML | 2,025&nbsp;t - 567&nbsp;t |
+| [Infinite Large Tellurium Container](Mods#si-infinite-expanse)<br/>[Tellurium Large I. Cargo Container](Mods#si-infinite-expanse) | T5 | 52,233.6&nbsp;kg | 3x3x3 | 421.88&nbsp;ML | 4,218.75&nbsp;t - 1,181.25&nbsp;kt |
 
 ## Small Grid
 | Block | Tier | Mass | Dimensions | Inventory | Cargo mass |
