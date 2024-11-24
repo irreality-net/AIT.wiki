@@ -9,6 +9,7 @@
   * Map
   * [Discord](Stone-Industries-Discord)
   * Rules
+  * Support Tickets
 * [[Tiered Tech]]
   * [[Tech Components]]
   * Inventory Blocks
