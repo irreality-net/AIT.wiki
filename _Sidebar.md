@@ -1,5 +1,5 @@
 * [[Home]]
-* Stone Industries Universe
+* [[Stone Industries Universe]]
   * Quick Start
   * Discord
   * [Servers](Stone-Industries-Servers)
