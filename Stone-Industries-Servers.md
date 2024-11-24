@@ -21,11 +21,3 @@ Details: [#se-server-info / Overview, Map, Login, Creative World](https://discor
 | 68.132.49.53:27051 | Waterloo Space |
 | 68.132.49.53:27052 | Waterloo Planet |
 
-# World Settings
-| Setting | Value |
-|---|---|
-| Character Inventory Size | 20x |
-| Block Inventory Size | 10x |
-| Refinery Speed | 3x |
-| Assembler Speed | 3x |
-| Assembler Efficiency | 1x |
