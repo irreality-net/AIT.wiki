@@ -8,6 +8,8 @@
   * Block Limits
 * [[Tiered Tech]]
   * [[Tech Components]]
+  * Inventories
+    * [[Small Cargo Containers]]
   * Production Blocks
     * Assemblers
     * [[O2/H2 Generators]]
