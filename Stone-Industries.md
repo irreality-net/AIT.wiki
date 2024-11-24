@@ -1,4 +1,6 @@
 # Connecting
+Details: [#se-server-info / Overview, Map, Login, Creative World](https://discord.com/channels/622173015404314664/1050797930438725714/1078665090036932728)
+
 ## Address
 68.132.49.53
 
