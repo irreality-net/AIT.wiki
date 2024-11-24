@@ -2,7 +2,7 @@
 ## Address
 68.132.49.53
 
-## Direct connect
+## Direct Connect
 Address | Destination
 ---|---
 68.132.49.53:27016 | Lobby
