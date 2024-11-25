@@ -29,7 +29,7 @@ Measured volume of H2 produced from 1M ice.
 
 | Block | Produced H2 |
 |---|---:|
-| [O2/H2 Generator](Mods#si-tiered-tech) |  |
+| [O2/H2 Generator](Mods#si-tiered-tech) | 20,001,810 L |
 | [Enhanced O2/H2 Generator](Mods#si-tiered-tech) |  |
 | [Proficient O2/H2 Generator](Mods#si-tiered-tech) |  |
 | [Upgradable O2/H2 Generator](Mods#si-ma-combined) | |
