@@ -33,7 +33,7 @@ Measured volume of H2 produced from 1M ice.
 | [Enhanced O2/H2 Generator](Mods#si-tiered-tech) |  |
 | [Proficient O2/H2 Generator](Mods#si-tiered-tech) |  |
 | [Upgradable O2/H2 Generator](Mods#si-ma-combined) | |
-| [Upgradable O2/H2 Generator](Mods#si-ma-combined) + 6 x Yield Module | |
+| [Upgradable O2/H2 Generator](Mods#si-ma-combined) + 6 x Yield Module | 59.03 ML |
 | [Elite O2/H2 Generator](Mods#si-tiered-tech) | 20 ML |
 | [Prosonic O2/H2 Generator](Mods#si-infinite-expanse) | |
 | [Tellurium O2/H2 Generator](Mods#si-infinite-expanse) | |
