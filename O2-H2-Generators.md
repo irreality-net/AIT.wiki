@@ -27,7 +27,7 @@ Included in the limit of 30 production blocks per grid.
 
 Measured volume of H2 produced from 1M ice.
 
-| Block | Produced H2 |
+| Block (large grid) | Produced H2 |
 |---|---:|
 | [O2/H2 Generator](Mods#si-tiered-tech) | 20.0 ML |
 | [Enhanced O2/H2 Generator](Mods#si-tiered-tech) | 20.0 ML |
