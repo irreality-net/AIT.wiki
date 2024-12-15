@@ -15,8 +15,8 @@ Vanilla economy and trade stations are disabled.
 All trade stations are run by players and usually are announced at [trade-posts](https://discord.com/channels/622173015404314664/1134288224517365860) forum. Players use [Exotic Tech](Tech-Components#exotic-tech) as a currency. Vanilla Space Credits are not very popular but sometimes used here and there. 
 
 ## High Resolution Map
-![stone-industries-map-v2-small](https://github.com/user-attachments/assets/4b97997d-667b-4c50-a28f-5046b33f560b)
-[Source](https://cdn.discordapp.com/attachments/622173015404314666/1317708028081999982/Galaxy_Map_v2_LargeTexxt_ingame-3.png?ex=675faabb&is=675e593b&hm=e04ad9c857e660de800838e71761e8fcf9d2c2fe1e74b431b184a0002fdeeb80&)
+![stone-industries-map-v2-small](https://github.com/user-attachments/assets/5e532657-b6bf-4b9c-a674-5f4dd0117202)
+[Source](https://cdn.discordapp.com/attachments/622173015404314666/1317707131629211719/Galaxy_Map_v2_LargeTexxt.png?ex=675fa9e5&is=675e5865&hm=e6c57231f20a29c9a6bdf234ac05819141e386836d3e1c5bd662c95e5b59c75f&)
 
 # World Settings
 | Setting | Value |
@@ -26,6 +26,3 @@ All trade stations are run by players and usually are announced at [trade-posts]
 | Refinery Speed | 3x |
 | Assembler Speed | 3x |
 | Assembler Efficiency | 1x |
-
-
-
