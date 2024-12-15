@@ -15,12 +15,8 @@ Vanilla economy and trade stations are disabled.
 All trade stations are run by players and usually are announced at [trade-posts](https://discord.com/channels/622173015404314664/1134288224517365860) forum. Players use [Exotic Tech](Tech-Components#exotic-tech) as a currency. Vanilla Space Credits are not very popular but sometimes used here and there. 
 
 ## High Resolution Map
-![stone-industries-map](https://github.com/user-attachments/assets/a3192b72-2657-4924-8fe0-178c7c4aeb9c)
-[Source](https://cdn.discordapp.com/attachments/1050797930438725714/1218537470543790130/Galaxy_Map.png?ex=6743c5b4&is=67427434&hm=cb8e6f0c580066c89a869c978ad335b2e36c6c8dd0771e211e344c91cd8d2503&)
-
-## 3D Map by Gem Squared
-![stone-industries-3d-map](https://github.com/user-attachments/assets/c15785cd-6631-46c8-8cb8-41e9bf744bd2)
-[Source](https://cdn.discordapp.com/attachments/622173015404314666/1211798433585823776/map_with_labels.png?ex=67444dfc&is=6742fc7c&hm=c41aef9f581f19d587dafc8c77b69b1e39075571ba392e8dbbd545f34248c848&)
+![stone-industries-map-v2-small](https://github.com/user-attachments/assets/d6e7049c-2922-4d73-aee4-331f856702a0)
+[Source](https://cdn.discordapp.com/attachments/622173015404314666/1317708028081999982/Galaxy_Map_v2_LargeTexxt_ingame-3.png?ex=675faabb&is=675e593b&hm=e04ad9c857e660de800838e71761e8fcf9d2c2fe1e74b431b184a0002fdeeb80&)
 
 # World Settings
 | Setting | Value |
@@ -30,5 +26,6 @@ All trade stations are run by players and usually are announced at [trade-posts]
 | Refinery Speed | 3x |
 | Assembler Speed | 3x |
 | Assembler Efficiency | 1x |
+
 
 
