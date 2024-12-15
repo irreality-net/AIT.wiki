@@ -43,16 +43,19 @@ For names containing space character use quotes: `/w "other player"`
 | Address | Destination |
 |---|---|
 | 68.132.49.53:27016 | Lobby |
-| 68.132.49.53:27010 | Avalon Space |
-| 68.132.49.53:27011 | Dover Planet |
-| 68.132.49.53:27012 | Dover Space |
-| 68.132.49.53:27013 | IK006 Space |
-| 68.132.49.53:27014 | Pelmuth Space |
-| 68.132.49.53:27015 | IK006 Planet |
-| 68.132.49.53:27017 | Pelmuth Planet |
-| 68.132.49.53:27020 | Deadworlds Space (Also KoTH) |
-| 68.132.49.53:27021 | Deadworlds Planet |
-| 68.132.49.53:27041 | Roach Motel |
-| 68.132.49.53:27051 | Waterloo Space |
-| 68.132.49.53:27052 | Waterloo Planet |
+| 68.132.49.53:27011 | Auroria Planet |
+| 68.132.49.53:27011 | Auroria Space |
+| 68.132.49.53:27013 | Zarion Planet |
+| 68.132.49.53:27013 | Zarion Space |
+| 68.132.49.53:27015 | Paratha Prime Planet |
+| 68.132.49.53:27015 | Paratha Prime Space |
+| 68.132.49.53:27021 | The Hub |
+| 68.132.49.53:27022 | Goldilocks Zone |
+| 68.132.49.53:27023 | Roach Motel |
+| 68.132.49.53:27024 | Roach Hostel |
+| 68.132.49.53:27031 | The Abyss |
+| 68.132.49.53:27031 | KoTH |
+| 68.132.49.53:27033 | Ravarno Planet |
+| 68.132.49.53:27033 | Volcanis Planet |
+| 68.132.49.53:27031 | Contested Barrens |
 
