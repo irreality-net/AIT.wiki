@@ -14,7 +14,7 @@ Tiers >T1 require lower tech components and assemblers and have separate tab in 
 | T4 | Prosonic Tech | 140 kg | 5 L | [Elite Assembler (T3)](Mods#si-tiered-tech) |
 | T5 | Tellurium Tech | 190 kg | 7 L | [Prosonic Assembler (T4)](Mods#si-infinite-expanse) |
 
-# Assembler Blueprints
+# Tech Components Blueprints
 
 | Tier | Component | T1 | T2 | T3 | T4 | Pt | U | Au | Ag | Mg | Co | Si | Ni | Fe |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
