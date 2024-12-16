@@ -19,8 +19,11 @@ All trade stations are run by players and usually are announced at [trade-posts]
 [Source](https://cdn.discordapp.com/attachments/622173015404314666/1317707131629211719/Galaxy_Map_v2_LargeTexxt.png?ex=675fa9e5&is=675e5865&hm=e6c57231f20a29c9a6bdf234ac05819141e386836d3e1c5bd662c95e5b59c75f&)
 
 ## Planets ##
+
 ### Zarion ###
 
+| Attribute | Value |
+|---|---|
 | Surface | Desert covered with sand and rocks |
 | Lifeforms | Rare spots with red trees and grass |
 | Gravity | 1.15G |
