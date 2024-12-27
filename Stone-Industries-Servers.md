@@ -43,12 +43,10 @@ For names containing space character use quotes: `/w "other player"`
 | Address | Destination |
 |---|---|
 | 68.132.49.53:27016 | Lobby |
-| 68.132.49.53:27011 | Auroria Planet |
 | 68.132.49.53:27011 | Auroria Space |
-| 68.132.49.53:27013 | Zarion Planet |
+| 68.132.49.53:27012 | Auroria Planet |
 | 68.132.49.53:27013 | Zarion Space |
-| 68.132.49.53:27015 | Paratha Prime Planet |
-| 68.132.49.53:27015 | Paratha Prime Space |
+| 68.132.49.53:27014 | Zarion Planet |
 | 68.132.49.53:27021 | The Hub |
 | 68.132.49.53:27022 | Goldilocks Zone |
 | 68.132.49.53:27023 | Roach Motel |
@@ -57,5 +55,5 @@ For names containing space character use quotes: `/w "other player"`
 | 68.132.49.53:27031 | KoTH |
 | 68.132.49.53:27033 | Ravarno Planet |
 | 68.132.49.53:27033 | Volcanis Planet |
-| 68.132.49.53:27031 | Contested Barrens |
+| 68.132.49.53:27033 | Contested Barrens |
 
