@@ -1,18 +1,15 @@
 # Map
 * Details: [#se-server-info / Overview, Map, Login, Creative World](https://discord.com/channels/622173015404314664/1050797930438725714)
 
-## Asteroids
-There are no asteroids in planet sectors. They are located in space sectors, usually about 200 km away from planet.
-
 ## NPCs
-There are no wolves or spiders. Also vanilla NPC encounters are disabled. Space Pirates (SPRT faction) spawn in PVP sectors.
+There are no wolves or spiders. Also vanilla NPC encounters are disabled. Space Pirates (SPRT faction) spawn in PVP sectors. There are reports about planetary encounters (UNKN faction) on Zarion.
 
-NPCs developed by Stone Industries ("roaches") can be found only in Roach Motel sectors: Roach Outer (easier) and Roach Inner (harder). They are much more difficult than vanilla NPCs and use all mods available for players.
+NPCs developed by Stone Industries ("roaches") can be found only in Roach sectors: Roach Motel (easier) and Roach Hostel (harder). They are much more difficult than vanilla NPCs and use all mods available for players.
 
 ## Trade Stations and Economy
 Vanilla economy and trade stations are disabled. 
 
-All trade stations are run by players and usually are announced at [trade-posts](https://discord.com/channels/622173015404314664/1134288224517365860) forum. Players use [Exotic Tech](Tech-Components#exotic-tech) as a currency. Vanilla Space Credits are not very popular but sometimes used here and there. 
+All trade stations are located in The Hub sector, run by players, and usually announced at [trade-posts](https://discord.com/channels/622173015404314664/1134288224517365860) forum. Players use [Exotic Tech](Tech-Components#exotic-tech) as a currency. Vanilla Space Credits are not very popular but sometimes used here and there. 
 
 ## High Resolution Map
 ![stone-industries-map-v2-preview](https://github.com/user-attachments/assets/86c56a69-0dda-4b05-8dc8-fd3ae3dcedb8)
@@ -20,16 +17,29 @@ All trade stations are run by players and usually are announced at [trade-posts]
 
 ## Planets ##
 
+### Auroria ###
+| Attribute | Value |
+|---|---|
+| Surface | Half of planet is a frozen desert. Other half is a frozen sea with earth-like islands. |
+| Weather | fog, snow, snowstorm, thunderstorm, sandstorm |
+| Lifeforms | earth-like trees and grass |
+| Gravity | 0.83G |
+| Oxygen | high, low at storms |
+| Temperature | warm at day, cold at night, freezing-inferno at storms |
+| Ores | Ag, Mg, Co, Si, Ni, Fe |
+| Ice | common |
+
 ### Zarion ###
 
 | Attribute | Value |
 |---|---|
-| Surface | Desert covered with sand and rocks |
-| Lifeforms | Rare spots with red trees and grass |
+| Surface | Desert covered with sand and rocks. |
+| Lifeforms | rare spots of red trees and grass |
 | Gravity | 1.15G |
-| Oxygen | Low |
-| Ores | Fe, Si, Co, Ni, Mg, Au, U |
-| Ice | Boulders |
+| Oxygen | low |
+| Temperature | |
+| Ores | Pt, U, Au, Ag, Mg, Co, Si, Ni, Fe |
+| Ice | extremely rare (boulders) |
 
 # World Settings
 | Setting | Value |
