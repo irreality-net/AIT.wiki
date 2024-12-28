@@ -12,7 +12,7 @@ There is client-side Nexus plugin which significantly reduces a time of transfer
 
 Global chat is synchronized between all servers and Discord channel [#in-game-chat](https://discord.com/channels/622173015404314664/756987227505950752). 
 
-Players who are located at other servers have their name prefixed with sector's tag e.g. [AvaSpc] means that player is located in Avalon Space.
+Players who are located at other servers have their name prefixed with sector's tag e.g. [ZARION] means that player is located in Zarion Planet sector. Messages from Discord are prefixed in game chat with [d].
 
 Global chat is selected by default. 
 
@@ -40,20 +40,20 @@ For names containing space character use quotes: `/w "other player"`
 68.132.49.53
 
 ## Direct Connect
-| Address | Destination |
-|---|---|
-| 68.132.49.53:27016 | Lobby |
-| 68.132.49.53:27011 | Auroria Space |
-| 68.132.49.53:27012 | Auroria Planet |
-| 68.132.49.53:27013 | Zarion Space |
-| 68.132.49.53:27014 | Zarion Planet |
-| 68.132.49.53:27021 | The Hub |
-| 68.132.49.53:27022 | Goldilocks Zone |
-| 68.132.49.53:27023 | Roach Motel |
-| 68.132.49.53:27024 | Roach Hostel |
-| 68.132.49.53:27031 | The Abyss |
-| 68.132.49.53:27031 | KoTH |
-| 68.132.49.53:27033 | Ravarno Planet |
-| 68.132.49.53:27033 | Volcanis Planet |
-| 68.132.49.53:27033 | Contested Barrens |
+| Address | Destination | Tag |
+|---|---|---|
+| 68.132.49.53:27016 | Lobby | LOBBY |
+| 68.132.49.53:27011 | Auroria Space | AURORIA SPACE |
+| 68.132.49.53:27012 | Auroria Planet | AURORIA |
+| 68.132.49.53:27013 | Zarion Space | ZARION SPACE |
+| 68.132.49.53:27014 | Zarion Planet | ZARION |
+| 68.132.49.53:27021 | The Hub | HUB |
+| 68.132.49.53:27022 | Goldilocks Zone | PVE |
+| 68.132.49.53:27023 | Roach Motel | MOTEL |
+| 68.132.49.53:27024 | Roach Hostel | HOSTEL |
+| 68.132.49.53:27031 | The Abyss | ABYSS |
+| 68.132.49.53:27031 | KoTH | ABYSS |
+| 68.132.49.53:27033 | Ravarno Planet | PVP |
+| 68.132.49.53:27033 | Volcanis Planet | PVP |
+| 68.132.49.53:27033 | Contested Barrens | PVP |
 
