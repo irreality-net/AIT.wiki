@@ -12,7 +12,7 @@ There is client-side Nexus plugin which significantly reduces a time of transfer
 
 Global chat is synchronized between all servers and Discord channel [#in-game-chat](https://discord.com/channels/622173015404314664/756987227505950752). 
 
-Players who are located at other servers have their name prefixed with sector's tag e.g. [ZARION] means that player is located in Zarion Planet sector. Messages from Discord are prefixed in game chat with [d].
+Players who are located at other servers have their name prefixed with sector's tag e.g. [ZARION] means that player is located in Zarion Planet sector. Messages from Discord are prefixed in game chat with [D].
 
 Global chat is selected by default. 
 
