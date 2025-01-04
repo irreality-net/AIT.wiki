@@ -15,6 +15,12 @@ All trade stations are located in The Hub sector, run by players, and usually an
 ![stone-industries-map-v2-preview](https://github.com/user-attachments/assets/86c56a69-0dda-4b05-8dc8-fd3ae3dcedb8)
 [Source](https://cdn.discordapp.com/attachments/622173015404314666/1317707131629211719/Galaxy_Map_v2_LargeTexxt.png?ex=675fa9e5&is=675e5865&hm=e6c57231f20a29c9a6bdf234ac05819141e386836d3e1c5bd662c95e5b59c75f&)
 
+## Jump Points ##
+| POI | GPS |
+|---|---|
+| Roach Hostel | GPS:Roach Hostel (Hard):3141257.07313057:-3446683.38721766:2916523.00637217:#FFFFD700: |
+| Roach Motel | GPS:Roach Motel (Easy):567510.399869282:-971508.608076831:464169.965317836:#FFD2691E: |
+
 ## Planets ##
 
 ### Auroria ###
