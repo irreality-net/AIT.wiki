@@ -35,6 +35,18 @@ All trade stations are located in The Hub sector, run by players, and usually an
 | Ores | Ag, Mg, Co, Si, Ni, Fe |
 | Ice | common |
 
+### Paratha Prime ### 
+| Attribute | Value |
+|---|---|
+| Surface | Earth-like. It used to have liquid water but it vaporized and left uneven surface of ice. |
+| Weather | fog |
+| Lifeforms | earth-like trees and grass |
+| Gravity | 1.8G (jetpacks do not work!) |
+| Oxygen | high |
+| Temperature | warm at day, cold at night |
+| Ores | Pt, U, Au, Ag, Mg, Co, Si, Ni, Fe |
+| Ice | common |
+
 ### Zarion ###
 
 | Attribute | Value |
