@@ -39,7 +39,7 @@ All trade stations are located in The Hub sector, run by players, and usually an
 | Attribute | Value |
 |---|---|
 | Surface | Earth-like. It used to have liquid water but it vaporized and left uneven surface of ice. |
-| Weather | fog |
+| Weather | fog, rain (not recognized by LCD) |
 | Lifeforms | earth-like trees and grass |
 | Gravity | 1.8G (jetpacks do not work!) |
 | Oxygen | high |
