@@ -12,8 +12,8 @@ Vanilla economy and trade stations are disabled.
 All trade stations are located in The Hub sector, run by players, and usually announced at [trade-posts](https://discord.com/channels/622173015404314664/1134288224517365860) forum. Players use [Exotic Tech](Tech-Components#exotic-tech) as a currency. Vanilla Space Credits are not very popular but sometimes used here and there. 
 
 ## High Resolution Map
-![stone-industries-map-v2-preview](https://github.com/user-attachments/assets/86c56a69-0dda-4b05-8dc8-fd3ae3dcedb8)
-[Source](https://cdn.discordapp.com/attachments/622173015404314666/1317707131629211719/Galaxy_Map_v2_LargeTexxt.png?ex=675fa9e5&is=675e5865&hm=e6c57231f20a29c9a6bdf234ac05819141e386836d3e1c5bd662c95e5b59c75f&)
+![SI_Universe_v2](https://github.com/user-attachments/assets/e4ea0016-17e4-479b-a76d-b25e3815b988)
+[Source](https://cdn.discordapp.com/attachments/1050797930438725714/1319387035034976326/SI_Universe_v2.png?ex=678caaae&is=678b592e&hm=42b2a6e6d94c8da0f02e6d0a9563621ebf928b6b96d3ccb1604675c00a8cd169&)
 
 ## Jump Points ##
 | POI | GPS |
