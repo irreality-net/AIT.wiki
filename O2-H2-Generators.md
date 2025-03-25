@@ -45,6 +45,7 @@ Measured volume of H2 produced from 1M ice.
 # Hydrogen Speed Comparison
 
 Build Info shows incorrect production rate for upgradable generators (always 5 kL/s).
+
 Rate of hydrogen production as measured by Gem Squared: https://discord.com/channels/622173015404314664/756986656929611827/1353973872164081784
 
 | Block (large grid) | Speed |
