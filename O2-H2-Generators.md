@@ -23,6 +23,10 @@
 # Block limits
 Included in the limit of 30 production blocks per grid.
 
+# Upgrade modules blinking yellow/red on generator
+
+It is a visual glitch with Upgradable O2/H2 Generator block which does not affect operation.
+
 # Hydrogen Yield Comparison
 
 Measured volume of H2 produced from 1M ice.
@@ -37,3 +41,15 @@ Measured volume of H2 produced from 1M ice.
 | [Elite O2/H2 Generator](Mods#si-tiered-tech) | 20.0 ML |
 | [Prosonic O2/H2 Generator](Mods#si-infinite-expanse) | 32.2 ML |
 | [Tellurium O2/H2 Generator](Mods#si-infinite-expanse) | 56.9 ML |
+
+# Hydrogen Speed Comparison
+
+Build Info shows incorrect production rate for upgradable generators (always 5 kL/s).
+Rate of hydrogen production as measured by Gem Squared: https://discord.com/channels/622173015404314664/756986656929611827/1353973872164081784
+
+| Block (large grid) | Speed |
+|---|---:|
+| [Upgradable O2/H2 Generator](Mods#si-ma-combined) + 6 x Yield Module | 3 kL/s |
+| [Upgradable O2/H2 Generator](Mods#si-ma-combined) | 5 kL/s |
+| [Elite O2/H2 Generator](Mods#si-tiered-tech) | 8 kL/s |
+| [Upgradable O2/H2 Generator](Mods#si-ma-combined) + 6 x Speed Module | 21 kL/s |
