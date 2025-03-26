@@ -98,3 +98,103 @@
 7. Autopilot destination #2
 8. Autopilot - On/Off
 9. Orbital Flight Computer - Autolevel On/Off
+
+# Rovers
+## Toolbar 1: Fuel and Propulsion
+1. Wake Up!
+2. Batteries - Recharge On/Off
+3. Hydrogen Tanks - Stockpile On/Off
+4. Wheels - On
+5. Wheels - Off
+6. Thrusters - On (optional)
+7. Thrusters - Off (optional)
+8. DAS Computer - Start
+9. DAS Computer - Stop
+
+## Toolbar 2: Systems
+1. Position Lights - On/Off
+2. Hydrogen Engines - On/Off
+3. O2/H2 Generators - On/Off
+4. -
+5. Reactors - On/Off
+6. Repair Projector - On/Off
+7. Rover specific system 1
+8. Rover specific system 2
+9. Oxygen Tanks - Stockpile On/Off
+
+## Toolbar 3: Parking and docking
+1. Exterior Lights - On/Off
+2. Camera Back - View
+3. MagLock - Switch Lock
+4. MagLock - Autolock On/Off
+5. Primary Connector - Switch Lock
+6. Primary Connector - On/Off
+7. Wheels - Decrease height Offset
+8. Wheels - Increase heigh
+9. Event Connector Locked - On/Off
+
+## Toolbar 4: Drive
+1. DAS Computer - Cruise Control On/Off
+2. DAS Computer - High Mode
+3. DAS Computer - Low Mode
+4. Camera Front - View
+5.
+6.
+7.
+8.
+9.
+
+## Toolbar 5: Emergency
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+## Toolbar 6: Rover Specific
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+## Toolbar 7: Rover Specific
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+## Toolbar 8: Auxiliary Connectors 
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+## Toolbar 9: Autopilot
+1. DAS Computer - Show/Hide GPS waypoints
+2. 
+3. 
+4. 
+5.
+6.
+7. DAS Computer - Inverse autopilot waypoints
+8. DAS Computer - Pause/Resume autopilot
+9. DAS Computer - On/Off autopilot and reset to first waypoint
