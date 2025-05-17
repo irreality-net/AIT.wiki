@@ -18,11 +18,13 @@
 | Elite Hydrogen Thruster<br/>Elite I. Thruster | T3 | 5,509&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 4.31&nbsp;kL/s | 8.64&nbsp;MN |
 | Enhanced Large I. Hydrogen Thruster | T1 | 12,910&nbsp;kg | 3x3x4 | 6.06&nbsp;blocks | 8.44&nbsp;kL/s | 14.40&nbsp;MN |
 | (Large) Enhanced Hydrogen Thruster | T1 | 12,910&nbsp;kg | 3x3x3 | 6.06&nbsp;blocks | 8.44&nbsp;kL/s | 14.40&nbsp;MN |
+| Prosonic Small Hydrogen Thruster Armored<br/>Prosonic Small Hydrogen Thruster Armored Slope | T4 | 13,018&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 8.16&nbsp;kL/s | 17.24&nbsp;MN |
 | Prosonic Hydrogen Thruster<br/>Prosonic I. Thruster | T4 | 11,018&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 8.29&nbsp;kL/s | 17.24&nbsp;MN |
 | Proficient Large I. Thruster | T2 | 18,636&nbsp;kg | 3x3x4 | 6.06&nbsp;blocks | 14.76&nbsp;kL/s | 28.80&nbsp;MN |
 | (Large) Proficient Hydrogen Thruster | T2 | 18,636&nbsp;kg | 3x3x3 | 6.06&nbsp;blocks | 14.76&nbsp;kL/s | 28.80&nbsp;MN |
-| Tellurium Hydrogen Thruster | T5 | 23,036&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 16.00&nbsp;kL/s | 35.44&nbsp;MN | 
+| Tellurium Small Hydrogen Thruster Armored<br/>Tellurium Small Hydrogen Thruster Armored Slope | T5 | 43,036&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 15.87&nbsp;kL/s | 35.44&nbsp;MN | 
 | Tellurium I. Hydrogen Thruster | T5 | 26,836&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 15.62&nbsp;kL/s | 35.44&nbsp;MN | 
+| Tellurium Hydrogen Thruster | T5 | 23,036&nbsp;kg | 1x1x1 | 1.96&nbsp;blocks | 16.00&nbsp;kL/s | 35.44&nbsp;MN | 
 | Elite Large I. Thruster | T3 | 26,951&nbsp;kg | 3x3x4 | 6.06&nbsp;blocks | 25.83&nbsp;kL/s | 57.60&nbsp;MN |
 | (Large) Elite Hydrogen Thruster | T3 | 26,951&nbsp;kg | 3x3x3 | 6.06&nbsp;blocks | 25.83&nbsp;kL/s | 57.60&nbsp;MN |
 | Prosonic Large I. Thruster | T4 | 53,902&nbsp;kg | 3x3x4 | 6.12&nbsp;blocks | 51.54&nbsp;kL/s | 114.60&nbsp;MN |
