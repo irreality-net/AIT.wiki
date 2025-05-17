@@ -22,5 +22,6 @@
     * [[O2/H2 Generators]]
     * Oxygen Farms
   * Propulsion Blocks
+    * [[Hydrogen Thrusters]]
     * [[Epstein Drives]]
     * [[Jump Drives]]
