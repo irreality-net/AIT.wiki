@@ -5,6 +5,8 @@
 | Small Hydrogen Thruster Armored | T0 | 1,720&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 0.80&nbsp;kL/s | 1.08&nbsp;MN |
 | Small Hydrogen Thruster Armored Slope | T0 | 1,520&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 0.80&nbsp;kL/s | 1.08&nbsp;MN |
 | Hydrogen Thruster<br/>Industrial Hydrogen Thruster | T0 | 1,420&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 0.80&nbsp;kL/s | 1.08&nbsp;MN |
+| Enhanced Small Hydrogen Thruster Armored | T1 | 3,100&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 1.41&nbsp;kL/s | 2.16&nbsp;MN |
+| Enhanced Small Hydrogen Thruster Armored Slope | T1 | 2,800&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 1.41&nbsp;kL/s | 2.16&nbsp;MN |
 | Enhanced Hydrogen Thruster<br/>Enhanced I. Thruster | T1 | 2,640&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 1.41&nbsp;kL/s | 2.16&nbsp;MN |
 | Proficient Hydrogen Thruster<br/>Proficient I. Thruster | T2 | 3,810&nbsp;kg | 1x1x1 | 1.94&nbsp;blocks | 2.46&nbsp;kL/s | 4.32&nbsp;MN |
 | Industrial Large Hydrogen Thruster | T0 | 6,940&nbsp;kg | 3x3x4 | 6.06&nbsp;blocks | 4.82&nbsp;kL/s | 7.20&nbsp;MN |
