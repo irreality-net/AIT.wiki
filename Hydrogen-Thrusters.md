@@ -35,6 +35,7 @@
 | Elite Large Hydrogen Thruster Armored Slope | T3 | 49,539&nbsp;kg | 3x3x3 | 6.06&nbsp;blocks | 25.83&nbsp;kL/s | 57.60&nbsp;MN |
 | Elite Large I. Thruster | T3 | 26,951&nbsp;kg | 3x3x4 | 6.06&nbsp;blocks | 25.83&nbsp;kL/s | 57.60&nbsp;MN |
 | Elite (Large) Hydrogen Thruster | T3 | 26,951&nbsp;kg | 3x3x3 | 6.06&nbsp;blocks | 25.83&nbsp;kL/s | 57.60&nbsp;MN |
+| Prosonic Large Hydrogen Thruster Armored<br/>Prosonic Large Hydrogen Thruster Armored Slope | T4 | 73,902&nbsp;kg | 3x3x3 | 6.12&nbsp;blocks | 51.54&nbsp;kL/s | 114.60&nbsp;MN |
 | Prosonic Large I. Thruster | T4 | 53,902&nbsp;kg | 3x3x4 | 6.12&nbsp;blocks | 51.54&nbsp;kL/s | 114.60&nbsp;MN |
 | Prosonic (Large) Hydrogen Thruster | T4 | 53,902&nbsp;kg | 3x3x3 | 6.12&nbsp;blocks | 51.54&nbsp;kL/s | 114.60&nbsp;MN |
 | Tellurium Large I. Thruster | T5 | 112,740&nbsp;kg | 3x3x4 | 6.12&nbsp;blocks | 102.95&nbsp;kL/s | 228.60&nbsp;MN | 
