@@ -12,16 +12,17 @@
   * Support Tickets
 * [[Tiered Tech]]
   * [[Tech Components]]
-  * Inventory Blocks
+  * Inventory
     * [[Small Cargo Containers]]
     * [[Large Cargo Containers]]
-  * Production Blocks
+  * Production
     * [[Assemblers]]
     * [[Refineries]]
     * Stone Incinerators
     * [[O2/H2 Generators]]
     * Oxygen Farms
-  * Propulsion Blocks
+  * Mobility
     * [[Hydrogen Thrusters]]
     * [[Epstein Drives]]
     * [[Jump Drives]]
+    * [[Gyroscopes]]
