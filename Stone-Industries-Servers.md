@@ -53,7 +53,7 @@ For names containing space character use quotes: `/w "other player"`
 | 68.132.49.53:27024 | Roach Hostel | HOSTEL |
 | 68.132.49.53:27031 | The Abyss | ABYSS |
 | 68.132.49.53:27031 | KoTH | ABYSS |
-| 68.132.49.53:27033 | Ravarno Planet | PVP |
+| 68.132.49.53:27033 | Ravarna Planet | PVP |
 | 68.132.49.53:27033 | Volcanis Planet | PVP |
 | 68.132.49.53:27033 | Contested Barrens | PVP |
 
